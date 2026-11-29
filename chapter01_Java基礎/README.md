@@ -1,19 +1,36 @@
 # chapter01_Java基礎
 
-## 学習内容
+## サンプルコード
 
-- Javaとは何か
-- プログラムの基本構造
-- System.out.println()
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("プログラムのはじまり");
+        System.out.println("プログラムのおわり");
+    }
+}
 
-## 学習状況
+## 学んだこと
 
-理解度: ★☆☆☆☆
+- System.out.println() を使うと文字を表示できる。
+- プログラムは上から順番に実行される。
 
-## メモ
+## 自分で試したこと
 
-Javaプログラムの基本を学習した。
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("おはよう");
+        System.out.println("こんにちは");
+        System.out.println("こんばんは");
+    }
+}
 
-System.out.println()を使うと文字を表示できる。
+## 気付いたこと
 
-まだ難しいですが少しずつ理解していきます。
+- 表示する文字は自由に変更できた。
+- System.out.println() を増やすと表示行も増えた。
+- 書いた順番で表示された。
+
+## 分からないこと
+
+- publicの意味
+- staticの意味

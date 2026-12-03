@@ -1,13 +1,14 @@
 # chapter01_Java基礎
 
 ## サンプルコード
-
-public class Main {
+class Main {
     public static void main(String[] args) {
-     System.out.println("プログラムのはじまり");
-　　　System.out.println("プログラムのおわり");
+        System.out.println("プログラムのはじまり");
+
+        System.out.println("プログラムのおわり");
     }
 }
+
 
 ## 学んだこと
 

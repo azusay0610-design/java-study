@@ -3,6 +3,7 @@
 ## サンプルコード
 class Main {
     public static void main(String[] args) {
+       
         System.out.println("プログラムのはじまり");
 
         System.out.println("プログラムのおわり");

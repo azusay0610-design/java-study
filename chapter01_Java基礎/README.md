@@ -10,6 +10,17 @@ class Main {
     }
 }
 
+public class Main {
+    public static void main(String[] args) {
+
+        System.out.println("Java" + "勉強中");
+
+        System.out.println("梓" + "です");
+
+        System.out.println("20" + "24");
+    }
+}
+
 
 ## 学んだこと
 
@@ -17,6 +28,10 @@ class Main {
 
 - System.out.println() を使うと文字を表示できる。
 - 文字列はダブルクォーテーション("")で囲む。
+- - + を使うと文字列をつなげることができた。
+- "20" と "24" は数値ではなく文字列として連結された。
+- ダブルクォーテーションで囲むかどうかで結果が変わる。
+
 
 ### コメント
 

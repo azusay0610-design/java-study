@@ -146,9 +146,5 @@ public class Main {
 - 書いた順番で表示された。
 - System.out.println() を増やすと表示行も増えた。
 
-## 分からないこと
-
-- publicの意味
-- staticの意味
 
 

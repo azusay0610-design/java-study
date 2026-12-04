@@ -81,8 +81,8 @@ public class Main {
 
 
 ### 数値と計算
-
 public class Main {
+
     public static void main(String[] args) {
 
         System.out.println(20);
@@ -90,8 +90,15 @@ public class Main {
         System.out.println(10 + 5);
 
         System.out.println("10 + 5");
+
+        System.out.println(20 / 4);
+
+        System.out.println(4 * 5);
+
+        System.out.println(10 % 3);
     }
 }
+
 
 ## 気付いたこと
 
@@ -115,7 +122,10 @@ public class Main {
 - 数値は計算される。
 - 同じ 10 + 5 でも文字列にすると計算されない。
 - 書き方によって表示結果が変わる。
-
+- / を使うと割り算ができた。
+- * を使うと掛け算ができた。
+- % を使うと余りが表示された。
+  
 ### プログラムの実行
 
 - 書いた順番で表示された。

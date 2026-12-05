@@ -60,10 +60,4 @@ class Main {
 }
 
 
-## メモ
-
-- intは整数
-- Stringは文字列
-
-
 

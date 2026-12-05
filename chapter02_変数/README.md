@@ -1,11 +1,15 @@
 # chapter02_変数
 
 int number;
+
 number = 3;
+
 System.out.println(number);
 
 String name;
+
 name = "wanko";
+
 System.out.println(name);
 
 ## 学んだこと
